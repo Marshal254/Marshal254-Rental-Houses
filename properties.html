@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Properties | Marshal254 Rentals</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Available Houses</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="properties.html" class="active">Properties</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <section class="featured-houses">
+    <div class="house-list">
+      <div class="house">
+        <img src="images/house1.jpg" alt="Bedsitter in Kiambu">
+        <h3>Bedsitter – Kiambu</h3>
+        <p>Price: KES 6,000</p>
+        <button onclick="bookHouse('Bedsitter – Kiambu', 6000)">Book Now</button>
+      </div>
+
+      <div class="house">
+        <img src="images/house2.jpg" alt="1BR in Thika">
+        <h3>1 Bedroom – Thika</h3>
+        <p>Price: KES 9,000</p>
+        <button onclick="bookHouse('1 Bedroom – Thika', 9000)">Book Now</button>
+      </div>
+
+      <div class="house">
+        <img src="images/house3.jpg" alt="2BR in Nairobi">
+        <h3>2 Bedroom – Nairobi</h3>
+        <p>Price: KES 15,000</p>
+        <button onclick="bookHouse('2 Bedroom – Nairobi', 15000)">Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Follow us on 
+      <a href="https://instagram.com/davimarshal254" target="_blank">Instagram</a> |
+      <span class="email-icon">📧</span> <span class="hidden-email">davidmacharia662@gmail.com</span>
+    </p>
+    <p>&copy; 2025 Marshal254 Rental Houses</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

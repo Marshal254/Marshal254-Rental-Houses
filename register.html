@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register | Marshal254 Rental Houses</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Marshal254 Rentals</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html" class="active">Register</a>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Create Your Account</h2>
+    <form id="registerForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required />
+
+      <label for="location">Location</label>
+      <select id="location" name="location" required>
+        <option value="">Select Location</option>
+        <option value="Muthaiga">Muthaiga</option>
+        <option value="Kiambu">Kiambu</option>
+        <option value="Nairobi">Nairobi</option>
+        <option value="Thika">Thika</option>
+      </select>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required />
+
+      <button type="submit">Register</button>
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>Follow us on 
+      <a href="https://instagram.com/davimarshal254" target="_blank">Instagram</a> |
+      <span class="email-icon">📧</span> <span class="hidden-email">davidmacharia662@gmail.com</span>
+    </p>
+    <p>&copy; 2025 Marshal254 Rental Houses</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
